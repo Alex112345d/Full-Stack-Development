@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nischal — Base Camp to Summit: a Full Stack Portfolio (TNE CET138)</title>
+<meta name="description" content="ePortfolio for TNE CET138 Assignment 1: what full stack development is, framed as a Himalayan base-camp-to-summit ascent, with working demonstrations of HTML, CSS, Bootstrap and JavaScript." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+<div class="scroll-progress" id="progress-bar" aria-hidden="true"></div>
+
+<aside class="ridge-rail" aria-hidden="true">
+  <svg viewBox="0 0 46 1000" preserveAspectRatio="none">
+    <path d="M23 0 L10 70 L30 150 L8 240 L32 330 L12 430 L28 540 L14 650 L30 750 L10 850 L24 930 L23 1000" />
+  </svg>
+  <div class="ridge-marker" id="ridge-marker">
+    <span class="ridge-dot"></span>
+    <span class="ridge-alt" id="ridge-alt">2,860m</span>
+  </div>
+</aside>
+
+<header class="topnav">
+  <a href="#overview" class="wordmark" style="text-decoration:none;color:inherit;">
+    Nischal
+    <small>TNE CET138 &middot; Assignment 1</small>
+  </a>
+  <nav aria-label="Camps">
+    <a href="#overview">Lukla</a>
+    <a href="#basecamp">Base Camp</a>
+    <a href="#campii">Camp II</a>
+    <a href="#campiii">Camp III</a>
+    <a href="#campiv">Camp IV</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ================= SECTION 1 — OVERVIEW: WHAT IS FULL STACK DEVELOPMENT ================= -->
+  <section id="overview" class="hero camp">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1487505983481-9aa2d9f9901a?fm=jpg&q=70&w=1800&auto=format&fit=crop"
+           alt="MacBook screen showing lines of code" loading="eager">
+    </div>
+
+    <span class="tag-elev">Lukla &middot; 2,860m &middot; where the trek begins</span>
+    <h1>Building the full stack is a climb, not a single step — <em>base camp to summit.</em></h1>
+    <p class="lede">
+      A full stack developer works across every layer a web request touches: the interface people see
+      (front end), the logic that processes what they asked for (back end), and the data it's all built
+      on (database). This portfolio climbs through that stack exactly the way a trek climbs a mountain —
+      one camp, one skill, at a time. Scroll to follow the ridge line on the left; the altitude reading
+      tracks your position through the module's five sections.
+    </p>
+    <div class="hero-actions">
+      <span class="magnetic"><a class="btn solid" href="#basecamp">Start the ascent &darr;</a></span>
+      <span class="magnetic"><a class="btn" href="https://www.sunderland.ac.uk/" target="_blank" rel="noopener">University of Sunderland &#8599;</a></span>
+    </div>
+
+    <div class="marquee">
+      <div class="marquee__track">
+        <span>HTML<span></span></span><span>CSS<span></span></span><span>Bootstrap<span></span></span><span>JavaScript<span></span></span><span>Git<span></span></span><span>Responsive design<span></span></span><span>Accessibility<span></span></span>
+        <span>HTML<span></span></span><span>CSS<span></span></span><span>Bootstrap<span></span></span><span>JavaScript<span></span></span><span>Git<span></span></span><span>Responsive design<span></span></span><span>Accessibility<span></span></span>
+      </div>
+    </div>
+
+    <div class="camp-head" style="margin-top:70px;">
+      <h2>The three camps of a request</h2>
+      <p class="lede">Click each one open — built with native <code>&lt;details&gt;</code>, no JavaScript involved.</p>
+    </div>
+    <div class="ascent">
+      <details open>
+        <summary><span class="n">Summit</span><strong>Client (Front End)</strong></summary>
+        <p class="body">What the climber actually sees and touches: HTML, CSS and JavaScript running in
+          the browser, often alongside a framework like Bootstrap, React or Vue. Its job is to render the
+          interface and talk to the server.</p>
+      </details>
+      <details>
+        <summary><span class="n">Camp IV</span><strong>Server (Back End)</strong></summary>
+        <p class="body">Receives requests — "log this user in", "save this order" — runs business logic,
+          and talks to the database. Built with Node.js, PHP, Python/Django, Java/Spring, and the like.</p>
+      </details>
+      <details>
+        <summary><span class="n">Base Camp</span><strong>Database</strong></summary>
+        <p class="body">The foundation everything else is built on: stores and retrieves data reliably.
+          Relational (MySQL, PostgreSQL) or document-based (MongoDB), read and written on the client's
+          behalf.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 2 — HTML ================= -->
+  <section id="basecamp" class="camp">
+    <div class="camp-head">
+      <span class="tag-elev">Base Camp &middot; 5,364m &middot; the foundation</span>
+      <h2>HTML — semantic structure, not just tags</h2>
+      <p class="lede">Every gold label below is a real, rendered HTML element. Semantic tags describe
+        <em>what content is</em>, not just how it looks — which is what screen readers, search engines
+        and the next developer reading this code all rely on.</p>
+    </div>
+
+    <div class="tagged">
+      <header data-tag="header">
+        <strong>The Himalayan Trail Journal</strong> — <span style="color:var(--text-dim)">field notes from the Khumbu</span>
+        <nav data-tag="nav">
+          <ul>
+            <li><a href="#basecamp">Home</a></li>
+            <li><a href="#basecamp">Routes</a></li>
+            <li><a href="#basecamp">About</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <article data-tag="article">
+        <h3>Crossing the Thorong La Pass</h3>
+        <p>Published <time data-tag="time" datetime="2026-10-12">12 Oct 2026</time>. The hardest stretch
+          wasn't the altitude — it was <mark>starting at 4 a.m.</mark> in the cold.</p>
+
+        <figure data-tag="figure">
+          <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?fm=jpg&q=70&w=1200&auto=format&fit=crop"
+               alt="Snow-capped Annapurna peaks rising above a layer of cloud in Nepal" loading="lazy">
+          <figcaption data-tag="figcaption">The Annapurna range from Poon Hill, just before sunrise. Photo: Daniel Leone / Unsplash.</figcaption>
+        </figure>
+
+        <aside data-tag="aside"><strong>Trail tip:</strong> acclimatise for at least two nights before attempting the pass.</aside>
+      </article>
+
+      <footer data-tag="footer">&copy; 2026 The Himalayan Trail Journal — built for TNE CET138</footer>
+    </div>
+
+    <div class="form-demo panel">
+      <h3>Accessible, validating form</h3>
+      <p class="lede" style="margin-bottom:10px;">Uses <code>&lt;fieldset&gt;</code>/<code>&lt;legend&gt;</code>
+        to group fields, <code>&lt;label for&gt;</code> tied to each input, native constraint attributes
+        (<code>required</code>, <code>type="email"</code>, <code>pattern</code>), and a hint linked with
+        <code>aria-describedby</code> — all enforced by the browser, zero JavaScript.</p>
+      <form onsubmit="return false;">
+        <fieldset>
+          <legend>Trip newsletter sign-up</legend>
+          <div class="field">
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="full-name" type="text" required minlength="2" placeholder="e.g. Nischal Shrestha">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required aria-describedby="email-hint" placeholder="you@example.com">
+            <small id="email-hint">We'll only use this to send trip updates.</small>
+          </div>
+          <div class="field">
+            <label for="phone">Nepali phone number</label>
+            <input id="phone" name="phone" type="tel" pattern="98[0-9]{8}" placeholder="98XXXXXXXX" aria-describedby="phone-hint">
+            <small id="phone-hint">Format: 98 followed by 8 digits.</small>
+          </div>
+          <span class="magnetic"><button class="btn solid" type="submit">Subscribe</button></span>
+        </fieldset>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 3 — CSS ================= -->
+  <section id="campii" class="camp">
+    <div class="camp-head">
+      <span class="tag-elev">Camp II &middot; 6,400m &middot; style the route</span>
+      <h2>CSS — custom properties and pure-CSS motion</h2>
+      <p class="lede">The whole site's palette comes from a handful of CSS <strong>custom properties</strong>
+        declared once. And the ridge line below isn't an image or a JS animation — it's one
+        <code>&lt;path&gt;</code> whose <code>stroke-dashoffset</code> is transitioned by CSS the moment
+        it scrolls into view.</p>
+    </div>
+
+    <div class="token-row">
+      <div class="swatch"><div class="chip" style="background:var(--bg)"></div><div class="label">--bg</div></div>
+      <div class="swatch"><div class="chip" style="background:var(--surface)"></div><div class="label">--surface</div></div>
+      <div class="swatch"><div class="chip" style="background:var(--coral)"></div><div class="label">--coral</div></div>
+      <div class="swatch"><div class="chip" style="background:var(--blue)"></div><div class="label">--blue</div></div>
+    </div>
+
+    <figure class="ridge-draw" id="ridge-draw">
+      <svg viewBox="0 0 700 140" preserveAspectRatio="none">
+        <path d="M0 120 L80 60 L150 95 L230 30 L310 80 L390 15 L470 70 L550 40 L620 90 L700 50" />
+      </svg>
+      <figcaption>A single path, animated purely by a CSS transition on <code>stroke-dashoffset</code> triggered by an <code>IntersectionObserver</code> toggling one class.</figcaption>
+    </figure>
+
+    <h3 style="margin-top:40px;">CSS-only accordion (the checkbox hack)</h3>
+    <p class="lede">Each row is a hidden checkbox plus a label; <code>input:checked ~ .panel-body</code>
+      animates <code>max-height</code> — no JavaScript runs.</p>
+    <div class="accordion">
+      <div class="row">
+        <input type="checkbox" id="acc-1">
+        <label for="acc-1" class="mono">Why a grid for the three-camp diagram, not floats?</label>
+        <div class="panel-body"><p>Grid lets the three panels share equal columns and collapse to a
+          single column on mobile with one media query, instead of clearing floats by hand.</p></div>
+      </div>
+      <div class="row">
+        <input type="checkbox" id="acc-2">
+        <label for="acc-2" class="mono">What does <code>prefers-reduced-motion</code> do here?</label>
+        <div class="panel-body"><p>It detects a visitor's OS-level request for less motion; this
+          stylesheet uses it to cut every animation and transition to near-zero for them.</p></div>
+      </div>
+      <div class="row">
+        <input type="checkbox" id="acc-3">
+        <label for="acc-3" class="mono">Is the ridge line on the left an image?</label>
+        <div class="panel-body"><p>No — it's an inline SVG <code>&lt;path&gt;</code> styled entirely
+          with CSS custom properties, so it repaints instantly if the theme colours ever change.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 4 — BOOTSTRAP ================= -->
+  <section id="campiii" class="camp">
+    <div class="camp-head">
+      <span class="tag-elev">Camp III &middot; 7,200m &middot; gear up</span>
+      <h2>Bootstrap Framework — responsive components, out of the box</h2>
+      <p class="lede">Section switches to Bootstrap 5 classes: a responsive navbar, the 12-column grid,
+        cards, a carousel, a progress bar and a modal — components that would take far longer to hand-roll.</p>
+    </div>
+
+    <div class="bs-wrap">
+      <nav class="navbar navbar-expand-md mb-4 px-3 py-2">
+        <div class="container-fluid p-0">
+          <a class="navbar-brand" href="#campiii">TrailGear</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#bsNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="bsNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link active" href="#campiii">Shop</a></li>
+              <li class="nav-item"><a class="nav-link" href="#campiii">Rentals</a></li>
+              <li class="nav-item"><a class="nav-link" href="#campiii">Guides</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <p class="mono" style="font-size:.78rem;color:var(--text-dim);">grid: .row / .col-md-4</p>
+      <div class="row g-3 mb-4">
+        <div class="col-md-4">
+          <div class="card h-100"><div class="card-body">
+            <h5 class="card-title">Trekking Boots</h5>
+            <p class="card-text">Waterproof, ankle support, rated to -10&deg;C.</p>
+            <span class="badge text-bg-warning">Best seller</span>
+          </div></div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100"><div class="card-body">
+            <h5 class="card-title">4-Season Tent</h5>
+            <p class="card-text">2-person, free-standing, packs to 3.4 kg.</p>
+            <span class="badge text-bg-secondary">In stock</span>
+          </div></div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100"><div class="card-body">
+            <h5 class="card-title">Trail Permit Guide</h5>
+            <p class="card-text">Everything needed for TIMS and ACAP permits.</p>
+            <button class="btn btn-sm btn-outline-light mt-2" data-bs-toggle="modal" data-bs-target="#permitModal">Learn more</button>
+          </div></div>
+        </div>
+      </div>
+
+      <div id="trailCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+        <div class="carousel-inner rounded">
+          <div class="carousel-item active">
+            <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?fm=jpg&q=70&w=1400&auto=format&fit=crop" class="d-block w-100" alt="Snow-capped Annapurna range above the clouds" style="max-height:280px;object-fit:cover;">
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1487505983481-9aa2d9f9901a?fm=jpg&q=70&w=1400&auto=format&fit=crop" class="d-block w-100" alt="MacBook screen showing code, macro shot" style="max-height:280px;object-fit:cover;">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#trailCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#trailCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+      </div>
+
+      <div class="progress mb-2" role="progressbar" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-bar" style="width:68%;background:var(--coral);">Permit paperwork — 68%</div>
+      </div>
+
+      <div class="modal fade" id="permitModal" tabindex="-1" aria-labelledby="permitModalLabel" aria-hidden="true">
+        <div class="modal-dialog"><div class="modal-content">
+          <div class="modal-header border-secondary">
+            <h5 class="modal-title" id="permitModalLabel">Permit Guide</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">Covers TIMS card and ACAP permit steps for the Annapurna Circuit — a
+            Bootstrap <code>.modal</code> triggered via <code>data-bs-toggle</code>, no custom JS.</div>
+        </div></div>
+      </div>
+
+      <p class="lede" style="margin-top:6px;">Classes used above: <code>.navbar</code> + <code>.collapse</code>
+        (responsive nav), <code>.row</code>/<code>.col-md-*</code> (grid), <code>.card</code>,
+        <code>.badge</code>, <code>.carousel</code>, <code>.progress</code> and <code>.modal</code> —
+        wired up by Bootstrap's bundled JS, not custom code.</p>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 5 — JAVASCRIPT ================= -->
+  <section id="campiv" class="camp">
+    <div class="camp-head">
+      <span class="tag-elev">Camp IV &middot; 7,950m &middot; the final push</span>
+      <h2>JavaScript — a Summit Checklist that actually works</h2>
+      <p class="lede">Add, complete, filter, delete, and persist steps — refresh the page and the list
+        is still there. Demonstrates DOM manipulation, <strong>event delegation</strong> (one listener
+        handles every row, including ones added after load), array methods, template literals and
+        <code>localStorage</code>. This page's cursor, scroll progress, altimeter and magnetic buttons
+        are the same toolkit at work.</p>
+    </div>
+
+    <div class="tracker panel">
+      <form id="task-form">
+        <input id="task-input" type="text" placeholder="Add a step…" aria-label="New step" autocomplete="off">
+        <span class="magnetic"><button class="btn solid" type="submit">Add</button></span>
+      </form>
+      <div class="filters" id="task-filters">
+        <button type="button" data-filter="all" class="active">all</button>
+        <button type="button" data-filter="active">active</button>
+        <button type="button" data-filter="completed">completed</button>
+      </div>
+      <ul class="task-list" id="task-list"></ul>
+      <div class="tracker-meta">
+        <span id="task-count"></span>
+        <button class="btn" id="clear-done" type="button" style="padding:7px 14px;">Clear completed</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="summit">
+    <span class="alt">Summit &middot; 8,849m</span>
+    <h2>Assignment submitted.</h2>
+    <p class="lede" style="margin-left:auto;margin-right:auto;">Built for TNE CET138 — Full Stack
+      Development, Assignment 1. Plain HTML, CSS and JavaScript, with Bootstrap 5 scoped to Camp III.
+      Photography by Daniel Leone and Marc Mueller, via Unsplash, used under the Unsplash License.</p>
+  </footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
